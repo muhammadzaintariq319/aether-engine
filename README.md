@@ -144,9 +144,9 @@ README.md
 ## Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Aether-Engine.git
+git clone https://github.com/muhammadzaintariq319/aether-engine.git
 
-cd Aether-Engine
+cd aether-engine
 ```
 
 ---
